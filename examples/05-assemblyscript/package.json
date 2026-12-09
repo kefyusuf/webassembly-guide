@@ -10,6 +10,6 @@
     "start": "npm run asbuild && node test.mjs"
   },
   "dependencies": {
-    "assemblyscript": "^0.28.3"
+    "assemblyscript": "^0.28.21"
   }
 }
